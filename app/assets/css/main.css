@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap');
+@import 'tailwindcss';
+
+:root {
+  --color-bg: #fffdfd;
+  --color-surface: #ffffff;
+  --color-pink-soft: #ffd9e8;
+  --color-green-fresh: #33f511;
+  --color-text-dark: #121212;
+  --color-text-gray: #4b5563;
+}
+
+html,
+body,
+#__nuxt {
+  min-height: 100%;
+}
+
+body {
+  font-family: 'Manrope', sans-serif;
+  background: radial-gradient(circle at 12% 18%, #ffe5ef 0%, #fffdfd 45%);
+  color: var(--color-text-dark);
+}
+
+.font-brand {
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+.ambient-bg {
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  position: fixed;
+  z-index: -1;
+}
+
+.orb {
+  border-radius: 9999px;
+  filter: blur(56px);
+  opacity: 0.35;
+  position: absolute;
+}
+
+.orb-pink {
+  background: #ff9dc6;
+  height: 15rem;
+  left: -3rem;
+  top: 9rem;
+  width: 15rem;
+}
+
+.orb-green {
+  background: #79ff67;
+  bottom: 4rem;
+  height: 18rem;
+  right: -5rem;
+  width: 18rem;
+}
+
+.nav-link {
+  border-radius: 9999px;
+  color: var(--color-text-gray);
+  font-size: 0.95rem;
+  font-weight: 700;
+  padding: 0.55rem 0.95rem;
+  transition: all 0.2s ease;
+}
+
+.nav-link:hover {
+  background: #ffffff;
+  color: #0a0a0a;
+  transform: translateY(-1px);
+}
+
+.nav-link-active {
+  background: linear-gradient(130deg, #ffbedb 0%, #fbf7ff 42%, #b8ffad 100%);
+  box-shadow: 0 8px 18px rgb(8 8 8 / 8%);
+  color: #0f0f0f;
+}
+
+.content-card {
+  background: rgb(255 255 255 / 86%);
+  border: 1px solid rgb(255 255 255 / 90%);
+  border-radius: 1.25rem;
+  box-shadow: 0 16px 28px rgb(15 23 42 / 9%);
+}
